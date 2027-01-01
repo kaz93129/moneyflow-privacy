@@ -1,25 +1,34 @@
-# Money Flow — Policy Pack
+# Money Flow
 
-Isi paket:
-1. `PRIVACY_POLICY.md` — draf Kebijakan Privasi berbahasa Indonesia.
-2. `TERMS_AND_EULA.md` — draf Ketentuan Layanan / EULA.
-3. `PLAY_CONSOLE_DATA_SAFETY.md` — audit teknis dan panduan deklarasi Data Safety.
+**Manage your finances with clarity.**
 
-## Catatan penting
-Dokumen disusun setelah pemeriksaan source code ZIP `CashTracker.zip`, termasuk `app.json`, AndroidManifest, `db.js`, `aiService.js`, `gdriveService.js`, `notificationService.js`, `SettingsScreen.js`, `ProfileScreen.js`, `HomeScreen.js`, dan `AboutScreen.js`.
+Money Flow adalah aplikasi pencatatan keuangan pribadi yang dirancang untuk membantu pengguna mengelola pemasukan, pengeluaran, dan aktivitas keuangan sehari-hari dengan lebih terstruktur.
 
-Ini adalah draf berbasis implementasi yang diperiksa, bukan opini hukum dan bukan jaminan persetujuan Google Play. Ada temuan yang harus diperbaiki sebelum submit, terutama API key Gemini di bundle klien, klaim “100% lokal” yang tidak akurat, dan penghapusan data/backup yang belum menyeluruh.
+## Features
 
-## Cara memakai
-- Publikasikan `PRIVACY_POLICY.md` sebagai halaman web HTML biasa melalui HTTPS, dapat diakses publik tanpa login/geoblocking. Jangan hanya mengunggah PDF atau file Markdown sebagai URL kebijakan.
-- Cantumkan URL halaman tersebut di Play Console dan sediakan akses dari dalam aplikasi.
-- EULA dapat ditampilkan sebagai halaman web atau layar dalam aplikasi. Jika ingin menjadikannya persetujuan kontraktual, tambahkan mekanisme persetujuan yang jelas sebelum penggunaan sesuai kebutuhan hukum.
-- Gunakan `PLAY_CONSOLE_DATA_SAFETY.md` sebagai lembar kerja, bukan salin-tempel tanpa memeriksa build release final.
+- **Transaction Management** — Catat pemasukan dan pengeluaran.
+- **Financial Overview** — Pantau kondisi keuangan melalui ringkasan dan statistik.
+- **Debt Management** — Kelola catatan utang dan piutang.
+- **Subscription Tracking** — Pantau langganan dan pembayaran berkala.
+- **Financial Insights** — Dapatkan wawasan keuangan berbantuan AI.
+- **Data Backup** — Simpan dan pulihkan data melalui Google Drive.
+- **CSV Export** — Ekspor catatan transaksi untuk kebutuhan dokumentasi.
 
-## Identitas yang dipakai dalam draf
-- App: Money Flow
-- Package: `com.kaz.moneyflow`
-- Developer label in app: Kaz Dev
-- Support/privacy contact found in app: `dinrastaman11@gmail.com`
+## Privacy & Legal
 
-Pastikan alamat kontak tersebut memang alamat dukungan yang ingin dipublikasikan. Jika tidak, ganti secara konsisten di seluruh dokumen dan aplikasi.
+Kami menghargai privasi dan keamanan informasi pengguna.
+
+Silakan baca dokumen berikut untuk memahami ketentuan penggunaan dan pengelolaan data aplikasi:
+
+- [Privacy Policy](./index.md)
+- [Terms & Conditions / EULA](./terms.md)
+
+## Support
+
+Untuk pertanyaan, bantuan, atau laporan terkait aplikasi, silakan hubungi:
+
+**Email:** dinrastaman11@gmail.com
+
+---
+
+© 2027 Money Flow. All rights reserved.
